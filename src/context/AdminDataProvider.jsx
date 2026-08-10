@@ -423,7 +423,7 @@ function getContentErrorMessage(error) {
   }
 
   if (error.status === 400) {
-    return 'Verifica los datos del formulario e inténtalo nuevamente.'
+    return error.message || 'Verifica los datos del formulario e inténtalo nuevamente.'
   }
 
   if (error.status === 413) {
